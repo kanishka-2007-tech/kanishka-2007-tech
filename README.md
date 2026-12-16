@@ -18,21 +18,22 @@
 
 <br/>
 
-<!-- ═══════════ ABOUT (terminal style) ═══════════ -->
+<!-- ═══════════ ABOUT ═══════════ -->
 ## `~/about`
 
-```ts
-const kanishka = {
-  role:       "B.Tech CSE Student & Full Stack Developer",
-  openSource: ["GSSoC'26 Contributor", "Pull Shark x3", "Pair Extraordinaire x2"],
-  learning:   ["Full Stack Development", "System Design", "Data Structures & Algorithms"],
-  building:   "Impactful, real-world projects",
-  motto:      "Code. Learn. Build. Repeat.",
-  lookingFor: ["Internships", "Open source collaborations", "Interesting problems"],
-};
-```
+<div align="center">
+
+<img src="./assets/about.svg" alt="About Kanishka Gupta" width="100%" />
 
 <br/>
+
+<img src="https://img.shields.io/badge/GSSoC'26-Contributor-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Pull%20Shark-x3-8957e5?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Pair%20Extraordinaire-x2-2ea043?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Learning-System%20Design-f78166?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Solving-DSA-e3b341?style=for-the-badge&logo=leetcode&logoColor=black" />
+
+</div>
 
 <!-- ═══════════ TECH STACK ═══════════ -->
 ## `~/stack`
