@@ -1,4 +1,4 @@
-<!-- ═══════════ HEADER BANNER ═══════════ -->
+<!-- ═══════════ HEADER ═══════════ -->
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f6feb,100:58a6ff&text=Kanishka%20Gupta&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20DSA%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" alt="header" />
@@ -18,7 +18,7 @@
 
 <br/>
 
-<!-- ═══════════ ABOUT ═══════════ -->
+<!-- ═══════════ ABOUT (terminal card) ═══════════ -->
 <div align="center">
 
 <img src="./assets/about.svg" alt="Kanishka Gupta - developer profile" width="100%" />
@@ -31,33 +31,6 @@
 <img src="https://img.shields.io/badge/Learning-System%20Design-f78166?style=for-the-badge" />
 
 </div>
-<br/>
-
-<!-- ═══════════ TECH STACK ═══════════ -->
-## `~/stack`
-
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&perline=6" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=6" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express&perline=6" /></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase&perline=6" /></td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&perline=6" /></td>
-  </tr>
-</table>
 
 <br/>
 
@@ -125,7 +98,7 @@
 
 <br/>
 
-<!-- ═══════════ SNAKE ═══════════ -->
+<!-- ═══════════ SNAKE + FOOTER ═══════════ -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
