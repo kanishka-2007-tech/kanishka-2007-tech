@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:052e16,100:166534&text=KANISHKA%20GUPTA&fontColor=86efac&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20FULL%20STACK%20DEVELOPER&descColor=d1fae5&descSize=16&descAlignY=61&animation=fadeIn" alt="Kanishka Gupta software engineer profile" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png" />
+  <img width="100%" alt="Kanishka Gupta" src="art/header-light.png" />
+</picture>
 
 <br />
 
