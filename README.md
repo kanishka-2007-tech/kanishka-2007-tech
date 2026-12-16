@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png" />
-  <img width="100%" alt="Kanishka Gupta" src="art/header-light.png" />
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:052e16,100:166534&text=KANISHKA%20GUPTA&fontColor=86efac&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20FULL%20STACK%20DEVELOPER&descColor=d1fae5&descSize=16&descAlignY=61&animation=fadeIn" alt="Kanishka Gupta software engineer profile" />
 
 <br />
 
@@ -37,7 +34,7 @@ I am Kanishka Gupta, a B.Tech Computer Science student focused on growing into a
 
 `[+]` Data structures, algorithms & problem solving
 
-`[+]` Open source collaboration - GSSoC'26 Contributor
+`[+]` Open source collaboration — GSSoC'26 Contributor
 
 ## `> ls ./featured-work`
 
@@ -97,12 +94,6 @@ Interactive game controlled with hand gestures.<br /><br />
 
 <div align="center">
 <a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-166534?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
-</div>
-
-## `> contribution --snake`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
 </div>
 
 ## `> connect --with-me`
