@@ -96,6 +96,12 @@ Interactive game controlled with hand gestures.<br /><br />
 <a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-166534?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </div>
 
+## `> contribution --snake`
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+</div>
+
 ## `> connect --with-me`
 
 Open to thoughtful collaborations, interesting engineering problems, and conversations about building better software.
