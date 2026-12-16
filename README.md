@@ -1,61 +1,142 @@
-<h1 align="center">Hi, I'm Kanishka Gupta 👋</h1>
-<h3 align="center">Full Stack Developer • Open Source Contributor • DSA Enthusiast</h3>
+<!-- ═══════════ HEADER BANNER ═══════════ -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=B.Tech+CSE+Student;GSSoC'26+Contributor;I+build+full-stack+projects;Always+learning+something+new" alt="Typing SVG" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f6feb,100:58a6ff&text=Kanishka%20Gupta&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20DSA%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" alt="header" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+B.Tech+CSE+Student;%24+cat+interests.txt+%E2%86%92+Full+Stack+%7C+System+Design+%7C+DSA;%24+git+commit+-m+%22GSSoC'26+contributor%22;%24+while+true%3B+do+learn%28%29%3B+build%28%29%3B+done" alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-## 👩‍💻 About Me
-- 🎓 B.Tech CSE student
-- 🏆 **GSSoC'26** contributor, merging PRs and learning in public
-- 🌱 Currently learning **Full Stack Development & System Design**
-- 🧠 Solving **Data Structures & Algorithms** regularly
-- 💬 Ask me about **Python, JavaScript/TypeScript, React, Node.js**
-- 🤝 Open to collaborating on open source projects
+<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=Profile%20Views&color=1f6feb&style=for-the-badge" />
 
-## 🛠️ Tech Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,react,nextjs,nodejs,express,mongodb,mysql,postgres,tailwind,git,docker&perline=8" />
-</p>
+</div>
 
-## 🚀 Featured Projects
-| Project | What it does | Tech |
-|---|---|---|
-| [**IRIS**](https://github.com/kanishka-2007-tech/IRIS) | Intelligent Risk Identification System. *Add one line on what risks it detects.* | TypeScript |
-| [**PharmaSense**](https://github.com/kanishka-2007-tech/PharmaSense) | *Add one line on what problem it solves.* | JavaScript |
-| [**CampusNexus**](https://github.com/kanishka-2007-tech/CampusNexus) | *Add one line, e.g. a campus platform for ...* | HTML/CSS/JS |
-| [**GestureGame**](https://github.com/kanishka-2007-tech/GestureGame) | *Add one line, e.g. a game controlled by hand gestures.* | HTML/JS |
-| [**Hospital Management System**](https://github.com/kanishka-2007-tech/hospital-management-system) | Python + MySQL hospital management app | Python, MySQL |
+<br/>
 
+<!-- ═══════════ ABOUT (terminal style) ═══════════ -->
+## `~/about`
 
-## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+```ts
+const kanishka = {
+  role:       "B.Tech CSE Student & Full Stack Developer",
+  openSource: ["GSSoC'26 Contributor", "Pull Shark x3", "Pair Extraordinaire x2"],
+  learning:   ["Full Stack Development", "System Design", "Data Structures & Algorithms"],
+  building:   "Impactful, real-world projects",
+  motto:      "Code. Learn. Build. Repeat.",
+  lookingFor: ["Internships", "Open source collaborations", "Interesting problems"],
+};
+```
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kanishka-2007-tech&theme=tokyonight&hide_border=true" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" />
-</p>
+<!-- ═══════════ TECH STACK ═══════════ -->
+## `~/stack`
 
----
-<p align="center"><i>"Code. Learn. Build. Repeat."</i> ⭐</p>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&perline=6" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=6" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express&perline=6" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase&perline=6" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&perline=6" /></td>
+  </tr>
+</table>
 
+<br/>
 
+<!-- ═══════════ PROJECTS ═══════════ -->
+## `~/projects`
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/kanishka-2007-tech/IRIS">IRIS</a></h3>
+      <b>Intelligent Risk Identification System</b><br/>
+      Risk detection and analysis platform.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💊 <a href="https://github.com/kanishka-2007-tech/PharmaSense">PharmaSense</a></h3>
+      <b>Pharma &amp; healthcare web app</b><br/>
+      Smart medicine-focused experience on the web.<br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/kanishka-2007-tech/CampusNexus">CampusNexus</a></h3>
+      <b>Campus hub</b><br/>
+      One place for campus life and resources.<br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖐️ <a href="https://github.com/kanishka-2007-tech/GestureGame">GestureGame</a></h3>
+      <b>Gesture-controlled game</b><br/>
+      Play using hand gestures.<br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏥 <a href="https://github.com/kanishka-2007-tech/hospital-management-system">Hospital Management System</a></h3>
+      <b>Python + MySQL</b> database-connected management system.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
+<br/>
 
+<!-- ═══════════ STATS ═══════════ -->
+## `~/stats`
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=kanishka-2007-tech&theme=tokyonight&hide_border=true&background=0d1117" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanishka-2007-tech&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=kanishka-2007-tech&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════ SNAKE ═══════════ -->
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+<br/><br/>
+
+```bash
+$ git push origin main  # keep shipping 🚀
+```
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:58a6ff,50:1f6feb,100:0d1117&section=footer" />
+
+</div>
