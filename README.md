@@ -19,11 +19,9 @@
 <br/>
 
 <!-- ═══════════ ABOUT ═══════════ -->
-## `~/about`
-
 <div align="center">
 
-<img src="./assets/about.svg" alt="About Kanishka Gupta" width="100%" />
+<img src="./assets/about.svg" alt="Kanishka Gupta - developer profile" width="100%" />
 
 <br/>
 
@@ -31,7 +29,6 @@
 <img src="https://img.shields.io/badge/Pull%20Shark-x3-8957e5?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Pair%20Extraordinaire-x2-2ea043?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Learning-System%20Design-f78166?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Solving-DSA-e3b341?style=for-the-badge&logo=leetcode&logoColor=black" />
 
 </div>
 
