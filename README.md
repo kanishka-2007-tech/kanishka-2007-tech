@@ -1,100 +1,117 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f6feb,100:58a6ff&text=KANISHKA%20GUPTA&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Kanishka Gupta - Software Engineer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+Software+Engineer;%24+focus+%E2%86%92+Full+Stack+%7C+System+Design+%7C+DSA;%24+status+%E2%86%92+Learning%2C+building%2C+shipping" alt="Developer introduction" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:052e16,100:166534&text=KANISHKA%20GUPTA&fontColor=86efac&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20FULL%20STACK%20DEVELOPER&descColor=d1fae5&descSize=16&descAlignY=61&animation=fadeIn" alt="Kanishka Gupta software engineer profile" />
 
 <br />
 
-<a href="https://github.com/kanishka-2007-tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" alt="Profile views" />
+<code>root@kanishka:~$ whoami</code>
+
+<h2>Software Engineer building useful systems with clean code.</h2>
+
+<a href="https://github.com/kanishka-2007-tech"><img src="https://img.shields.io/badge/GITHUB-0b0f0c?style=for-the-badge&logo=github&logoColor=86efac" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LINKEDIN-0b0f0c?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
+<a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0b0f0c?style=for-the-badge&logo=gmail&logoColor=f87171" alt="Email" /></a>
 
 </div>
 
 <br />
 
 ```text
-+------------------------------------------------------------------+
-|  kanishka@github                                                 |
-|  role      : Software Engineer                                  |
-|  strengths : Product thinking, clean code, problem solving       |
-|  interests : Full-stack systems, open source, system design      |
-|  currently : Building projects and sharpening engineering skills  |
-+------------------------------------------------------------------+
+┌──────────────────────────────────────────────────────────────────────┐
+│  kanishka@github                                                     │
+│  ├─ role       Software Engineer                                     │
+│  ├─ focus      Full-stack systems / Open source / System design      │
+│  ├─ mindset    Learn fast / Ship often / Improve continuously       │
+│  └─ status     Building the next thing                               │
+└──────────────────────────────────────────────────────────────────────┘
 ```
 
-## `$ about-me`
+## `> about --me`
 
-I am Kanishka Gupta, a B.Tech Computer Science student focused on becoming a well-rounded software engineer. I enjoy taking an idea from a rough concept to a useful product through thoughtful interfaces, dependable backend logic, and continuous iteration.
+I am Kanishka Gupta, a B.Tech Computer Science student focused on growing into a strong software engineer. I like turning ideas into dependable products through thoughtful UI, solid backend logic, and an engineering mindset.
 
-- Building practical, user-focused software
-- Learning full-stack development and system design
-- Solving data structures and algorithms problems
-- Contributing to open source as a GSSoC'26 Contributor
+`[+]` Full-stack development & system design
 
-## `$ selected-projects`
+`[+]` Data structures, algorithms & problem solving
+
+`[+]` Open source collaboration - GSSoC'26 Contributor
+
+## `> ls ./featured-work`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/kanishka-2007-tech/IRIS">IRIS</a></h3>
 Intelligent Risk Identification System for risk detection and analysis.<br /><br />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<code>TypeScript</code> <code>Risk Analysis</code>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/kanishka-2007-tech/PharmaSense">PharmaSense</a></h3>
-A medicine-focused healthcare web experience.<br /><br />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+Medicine-focused healthcare web experience.<br /><br />
+<code>JavaScript</code> <code>Healthcare</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/kanishka-2007-tech/CampusNexus">CampusNexus</a></h3>
-A central hub for campus life and resources.<br /><br />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+Central hub for campus life, information, and resources.<br /><br />
+<code>HTML</code> <code>Web App</code>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/kanishka-2007-tech/GestureGame">GestureGame</a></h3>
-An interactive game controlled with hand gestures.<br /><br />
-<img src="https://img.shields.io/badge/Interactive-1f6feb?style=flat-square&logo=github&logoColor=white" alt="Interactive project" />
+Interactive game controlled with hand gestures.<br /><br />
+<code>JavaScript</code> <code>Interactive UI</code>
 </td>
 </tr>
 </table>
 
-## `$ tech --stack`
+## `> cat ./toolbox`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,react,nextjs,nodejs,express,mongodb,mysql,postgres,firebase,supabase,tailwind,git,github,docker,linux&perline=10" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,react,nextjs,nodejs,express,mongodb,mysql,postgres,firebase,supabase,tailwind,git,github,docker,linux&perline=10" alt="Programming languages, frameworks, databases, and tools" />
 </div>
 
-## `$ github --stats`
+<br />
+
+<table>
+<tr>
+<td width="33%" align="center"><strong>LANGUAGES</strong><br /><br />C / C++ / Java<br />Python / JavaScript / TypeScript</td>
+<td width="33%" align="center"><strong>ENGINEERING</strong><br /><br />React / Next.js<br />Node.js / Express / REST APIs</td>
+<td width="33%" align="center"><strong>DATA + DEVOPS</strong><br /><br />MongoDB / SQL / Firebase<br />Git / Docker / Linux</td>
+</tr>
+</table>
+
+## `> git log --oneline`
 
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&count_private=true&include_all_commits=true" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=8" alt="Top languages" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&hide_border=true&bg_color=0b0f0c&title_color=86efac&icon_color=4ade80&text_color=d1fae5&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&hide_border=true&bg_color=0b0f0c&title_color=86efac&text_color=d1fae5&langs_count=6" height="165" alt="Top programming languages" />
+
 </div>
 
 <br />
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=kanishka-2007-tech&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub contribution streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanishka-2007-tech&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="96%" alt="GitHub activity graph" />
+<a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-166534?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </div>
 
-## `$ connect --with-me`
+## `> connect --with-me`
 
 Open to thoughtful collaborations, interesting engineering problems, and conversations about building better software.
 
 <div align="center">
-<a href="https://github.com/kanishka-2007-tech">GitHub</a> |
-<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/">LinkedIn</a> |
+
+<a href="https://github.com/kanishka-2007-tech">GitHub</a> &nbsp; // &nbsp;
+<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/">LinkedIn</a> &nbsp; // &nbsp;
 <a href="mailto:kanishkagupta2607@gmail.com">Email</a>
 
 <br /><br />
-<img src="https://github-profile-trophy.vercel.app/?username=kanishka-2007-tech&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
+
+<img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=VISITORS&color=166534&style=flat-square" alt="Profile visitors" />
 
 <br /><br />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:58a6ff,50:1f6feb,100:0d1117&section=footer" alt="Profile footer" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:166534,50:052e16,100:020617&section=footer" alt="Profile footer" />
+
 </div>
