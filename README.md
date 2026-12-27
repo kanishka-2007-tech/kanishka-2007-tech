@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:052e16,100:166534&text=KANISHKA%20GUPTA&fontColor=86efac&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20FULL%20STACK%20DEVELOPER&descColor=d1fae5&descSize=16&descAlignY=61&animation=fadeIn" alt="Kanishka Gupta software engineer profile" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07030f,45:500724,100:be185d&text=KANISHKA%20GUPTA&fontColor=f9a8d4&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20FULL%20STACK%20DEVELOPER&descColor=fce7f3&descSize=16&descAlignY=61&animation=fadeIn" alt="Kanishka Gupta software engineer profile" />
 
 <br />
 
@@ -8,9 +8,9 @@
 
 <h2>Software Engineer building useful systems with clean code.</h2>
 
-<a href="https://github.com/kanishka-2007-tech"><img src="https://img.shields.io/badge/GITHUB-0b0f0c?style=for-the-badge&logo=github&logoColor=86efac" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LINKEDIN-0b0f0c?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
-<a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0b0f0c?style=for-the-badge&logo=gmail&logoColor=f87171" alt="Email" /></a>
+<a href="https://github.com/kanishka-2007-tech"><img src="https://img.shields.io/badge/GITHUB-12081c?style=for-the-badge&logo=github&logoColor=f9a8d4" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="https://img.shields.io/badge/LINKEDIN-12081c?style=for-the-badge&logo=linkedin&logoColor=f472b6" alt="LinkedIn" /></a>
+<a href="mailto:kanishkagupta2607@gmail.com"><img src="https://img.shields.io/badge/EMAIL-12081c?style=for-the-badge&logo=gmail&logoColor=ff4da6" alt="Email" /></a>
 
 </div>
 
@@ -89,15 +89,19 @@ Interactive game controlled with hand gestures.<br /><br />
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&hide_border=true&bg_color=0b0f0c&title_color=86efac&icon_color=4ade80&text_color=d1fae5&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&hide_border=true&bg_color=0b0f0c&title_color=86efac&text_color=d1fae5&langs_count=6" height="165" alt="Top programming languages" />
+<img width="100%" src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution grid snake animation" />
+
+<br /><br />
+
+<img src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&hide_border=true&bg_color=12081c&title_color=f9a8d4&icon_color=f472b6&text_color=fce7f3&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&hide_border=true&bg_color=12081c&title_color=f9a8d4&text_color=fce7f3&langs_count=6" height="165" alt="Top programming languages" />
 
 </div>
 
 <br />
 
 <div align="center">
-<a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-166534?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
+<a href="https://github.com/kanishka-2007-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-be185d?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </div>
 
 ## `> connect --with-me`
@@ -112,10 +116,10 @@ Open to thoughtful collaborations, interesting engineering problems, and convers
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=VISITORS&color=166534&style=flat-square" alt="Profile visitors" />
+<img src="https://komarev.com/ghpvc/?username=kanishka-2007-tech&label=VISITORS&color=be185d&style=flat-square" alt="Profile visitors" />
 
 <br /><br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:166534,50:052e16,100:020617&section=footer" alt="Profile footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:be185d,50:500724,100:07030f&section=footer" alt="Profile footer" />
 
 </div>

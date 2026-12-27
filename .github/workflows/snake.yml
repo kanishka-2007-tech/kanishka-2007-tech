@@ -17,8 +17,8 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: kanishka-2007-tech
-          outputs: | 
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff4da6&color_dots=#1f1024,#5b1640,#9d174d,#ec4899,#ff85c0
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
