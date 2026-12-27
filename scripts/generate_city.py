@@ -524,12 +524,22 @@ def generate_svg(days: list[DayContrib], profile: ProfileStats, username: str) -
       }}
       @keyframes floatTag {{
         0%, 100% {{ transform: translateY(0px); }}
-        50% {{ transform: translateY(-3px); }}
+        50% {{ transform: translateY(-5px); }}
+      }}
+      @keyframes rippleRing {{
+        0% {{ r: 5px; opacity: 0.95; stroke-width: 2.2px; }}
+        100% {{ r: 30px; opacity: 0; stroke-width: 0.4px; }}
+      }}
+      @keyframes roofPulse {{
+        0%, 100% {{ filter: brightness(1); }}
+        50% {{ filter: brightness(1.32); }}
       }}
       .star {{ animation: twinkle 3.8s ease-in-out infinite; }}
-      .beacon {{ animation: beaconPulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
+      .beacon {{ animation: beaconPulse 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
+      .ripple {{ animation: rippleRing 2.2s ease-out infinite; }}
       .aurora {{ animation: glowDrift 7s ease-in-out infinite; }}
-      .callout {{ animation: floatTag 4.2s ease-in-out infinite; }}
+      .callout {{ animation: floatTag 3.8s ease-in-out infinite; }}
+      .roof-hi {{ animation: roofPulse 3.6s ease-in-out infinite; }}
     </style>
   </defs>""")
 
@@ -613,19 +623,20 @@ def generate_svg(days: list[DayContrib], profile: ProfileStats, username: str) -
         if d.date == best_day.date:
             best_top_pt = iso_project(wc, dc, h, ox, oy)
 
-        # Subtle SMIL breathing wave animation on taller buildings (staggered along timeline)
-        phase_delay = (d.week_idx / max(1, num_weeks)) * 4.5
-        amp = 2.6 if d.level >= 3 else 1.4
-        # Left face (facing lower-left)
+        # Visible traveling wave animation across the entire skyline (SMIL)
+        phase_delay = (d.week_idx / max(1, num_weeks)) * 3.8 + d.day_idx * 0.08
+        amp = min(14.0, 4.0 + h * 0.075)
+        roof_cls = ' class="roof-hi"' if d.level >= 3 else ""
         parts.append('      <g>')
-        if d.level >= 2:
-            parts.append(
-                f'        <animateTransform attributeName="transform" type="translate" '
-                f'values="0,0; 0,{-amp:.1f}; 0,0" dur="5.2s" begin="{phase_delay:.2f}s" repeatCount="indefinite"/>'
-            )
+        parts.append(
+            f'        <animateTransform attributeName="transform" type="translate" '
+            f'values="0,0; 0,{-amp:.1f}; 0,0; 0,0" keyTimes="0;0.28;0.56;1" '
+            f'calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" '
+            f'dur="4.2s" begin="{phase_delay:.2f}s" repeatCount="indefinite"/>'
+        )
         parts.append(f'        <polygon points="{pts((b_fl, b_fr, t_fr, t_fl))}" fill="{left_c}"/>')
         parts.append(f'        <polygon points="{pts((b_fr, b_br, t_br, t_fr))}" fill="{right_c}"/>')
-        parts.append(f'        <polygon points="{pts((t_bl, t_br, t_fr, t_fl))}" fill="{top_c}"/>')
+        parts.append(f'        <polygon points="{pts((t_bl, t_br, t_fr, t_fl))}" fill="{top_c}"{roof_cls}/>')
         parts.append('      </g>')
 
     parts.append("    </g>")
@@ -637,6 +648,7 @@ def generate_svg(days: list[DayContrib], profile: ProfileStats, username: str) -
     best_date_str = best_day.date.strftime("%d %b %Y")
     parts.append('    <g id="best-day-callout">')
     parts.append(f'      <circle cx="{bx:.1f}" cy="{by:.1f}" r="22" fill="url(#bestGlow)" class="beacon"/>')
+    parts.append(f'      <circle cx="{bx:.1f}" cy="{by:.1f}" r="6" fill="none" stroke="{THEME["baby"]}" class="ripple"/>')
     parts.append(f'      <circle cx="{bx:.1f}" cy="{by:.1f}" r="4.2" fill="#ffffff"/>')
     parts.append(
         f'      <line x1="{bx + 2:.1f}" y1="{by - 2:.1f}" x2="{tag_x - 2:.1f}" y2="{tag_y + 24:.1f}" '

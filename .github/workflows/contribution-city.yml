@@ -2,9 +2,19 @@ name: Generate 3D Contribution City
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths-ignore:
+      - "assets/**"
   schedule:
-    # Runs daily at 00:30 UTC
-    - cron: "30 0 * * *"
+    # Runs every hour to keep contribution count & city live
+    - cron: "0 * * * *"
+
+concurrency:
+  group: update-profile-svgs
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -43,6 +53,7 @@ jobs:
           git add assets/contribution-city-3d.svg assets/fish.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3D contribution city and fish tank SVGs"
+            git pull --rebase --autostash || true
             git push
           else
             echo "No changes to commit."
