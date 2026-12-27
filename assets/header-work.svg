@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Featured work">
+  <defs>
+    <linearGradient id="hwBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#190a28"/>
+      <stop offset="100%" stop-color="#0d0516"/>
+    </linearGradient>
+    <clipPath id="hwClip">
+      <rect x="0.5" y="0.5" width="1199" height="63" rx="15"/>
+    </clipPath>
+    <style>
+    .sans { font-family: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+</style>
+  </defs>
+  <g clip-path="url(#hwClip)">
+    <rect width="1200" height="64" fill="url(#hwBg)"/>
+    <text x="28" y="38" class="mono" font-size="16" font-weight="700" fill="#ffb6d9" letter-spacing="0.3">~/featured-work</text>
+    <rect x="0" y="59" width="236" height="5" rx="2.5" fill="#ff2e97"/>
+    <text x="1172" y="38" class="sans" font-size="15" font-weight="500" fill="#b388a8" text-anchor="end">things I built and keep shipping</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="15" fill="none" stroke="#3f1749" stroke-width="1.2"/>
+</svg>

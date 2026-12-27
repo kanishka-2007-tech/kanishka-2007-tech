@@ -39,31 +39,31 @@ LEVEL_MAP = {
     "FOURTH_QUARTILE": 4,
 }
 
-# Neo-pink cyberpunk palette matching README.md
+# Baby pink / neon cyberpunk pink palette matching profile cards
 THEME = {
-    "sky_top": "#07030f",
-    "sky_mid": "#14051c",
-    "sky_bottom": "#0e0614",
-    "card_border": "#831843",
-    "grid_top": "#120718",
-    "grid_left": "#1b0922",
-    "grid_right": "#100516",
-    "road": "#2a0e30",
-    "road_avenue": "#50164a",
-    "lot_top": "#1a0a21",
-    "lot_left": "#14071a",
-    "lot_right": "#0e0513",
+    "sky_top": "#160824",
+    "sky_mid": "#0e0517",
+    "sky_bottom": "#09040e",
+    "card_border": "#3f1749",
+    "grid_top": "#160822",
+    "grid_left": "#1e0b2e",
+    "grid_right": "#12061c",
+    "road": "#311240",
+    "road_avenue": "#5b1d5e",
+    "lot_top": "#1c0a29",
+    "lot_left": "#160820",
+    "lot_right": "#100518",
     "text_primary": "#fdf2f8",
-    "text_bright": "#f9a8d4",
-    "text_accent": "#f472b6",
-    "text_muted": "#f472b6",
-    "text_dim": "#9d4e78",
+    "text_bright": "#ffb6d9",
+    "text_accent": "#ff4da6",
+    "text_muted": "#ff85c0",
+    "text_dim": "#b388a8",
     # Per-level (top, left, right, edge, window_on, window_dim)
     "levels": {
-        1: ("#9d174d", "#70103a", "#4a0a26", "#db2777", "#f472b6", "#641238"),
-        2: ("#db2777", "#be185d", "#831843", "#f472b6", "#f9a8d4", "#7e1846"),
-        3: ("#f43f8f", "#db2777", "#9d174d", "#f9a8d4", "#fbcfe8", "#991b55"),
-        4: ("#fbcfe8", "#f43f8f", "#be185d", "#fdf2f8", "#ffffff", "#f472b6"),
+        1: ("#9d1757", "#6f1140", "#490a2b", "#ff2e97", "#ff85c0", "#6c1644"),
+        2: ("#e62987", "#be1868", "#80104a", "#ff5ca8", "#ffb6d9", "#8c1952"),
+        3: ("#ff5ca8", "#e62987", "#9d1757", "#ffcce6", "#ffe4f2", "#a81d62"),
+        4: ("#ffcce6", "#ff4da6", "#be1868", "#ffffff", "#ffffff", "#ff85c0"),
     },
 }
 
@@ -535,14 +535,17 @@ def generate_svg(days: list[DayContrib], username: str) -> str:
       <stop offset="100%" stop-color="{THEME['sky_bottom']}"/>
     </linearGradient>
     <radialGradient id="auroraGlow" cx="62%" cy="46%" r="52%">
-      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.24"/>
-      <stop offset="48%" stop-color="#500724" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#07030f" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ff2e97" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#d946ef" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09040e" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="cityUnderGlow" cx="50%" cy="56%" r="48%">
-      <stop offset="0%" stop-color="#ff2e97" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#07030f" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffb6d9" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#09040e" stop-opacity="0"/>
     </radialGradient>
+    <pattern id="cityDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.95" fill="#3a1746" opacity="0.42"/>
+    </pattern>
     <linearGradient id="slabLeft" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#4a1238"/>
       <stop offset="100%" stop-color="#19061a"/>
@@ -599,6 +602,7 @@ def generate_svg(days: list[DayContrib], username: str) -> str:
     parts.append('  <g clip-path="url(#cardClip)">')
     parts.append(f'    <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#skyGrad)"/>')
     parts.append(f'    <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#auroraGlow)"/>')
+    parts.append(f'    <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#cityDots)"/>')
     parts.append(f'    <ellipse cx="620" cy="400" rx="520" ry="175" fill="url(#cityUnderGlow)"/>')
 
     # Subtle horizon blueprint scanlines in deep sky
@@ -747,14 +751,14 @@ def generate_svg(days: list[DayContrib], username: str) -> str:
     parts.append(f'      <text x="{tx:.1f}" y="{ty - 3.5:.1f}" fill="#fdf2f8" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing="0.8">TODAY</text>')
     parts.append("    </g>")
 
-    # Top-left title & terminal subtitle
+    # Top-left title matching reference ~/year-in-code card style
     start_lbl = stats["start_date"].strftime("%b %Y")
     end_lbl = stats["end_date"].strftime("%b %Y")
     parts.append(f"""    <g id="header">
-      <text x="42" y="52" class="mono" font-size="11" font-weight="600" fill="#f472b6" letter-spacing="1.6">root@{html.escape(username)}:~$ ./city --3d --days={stats['total_days']}</text>
-      <text x="42" y="92" class="sans" font-size="30" font-weight="800" fill="#fdf2f8" letter-spacing="0.6">Contribution City</text>
-      <text x="42" y="114" class="mono" font-size="12" fill="#f9a8d4" opacity="0.85">Daywise 3D skyline  ·  {start_lbl} — {end_lbl}</text>
-      <line x1="42" y1="128" x2="290" y2="128" stroke="#9d174d" stroke-width="1"/>
+      <text x="42" y="50" class="mono" font-size="15.5" font-weight="700" fill="#ffb6d9" letter-spacing="0.4">~/year-in-code</text>
+      <text x="42" y="88" class="sans" font-size="29" font-weight="800" fill="#fdf2f8" letter-spacing="-0.4">3D Contribution City</text>
+      <text x="42" y="112" class="mono" font-size="12" fill="#ff85c0" opacity="0.88">@{html.escape(username)}  ·  {start_lbl} — {end_lbl}</text>
+      <rect x="42" y="124" width="66" height="3.5" rx="1.75" fill="#ff2e97"/>
     </g>""")
 
     # Stats HUD row right beneath the header (compact glass cards in open upper-left sky)
@@ -772,33 +776,33 @@ def generate_svg(days: list[DayContrib], username: str) -> str:
     card_gap = 10
     for label, value in stat_items:
         parts.append(
-            f'      <rect x="{card_x}" y="{card_y}" width="{card_w}" height="52" rx="8" '
-            f'fill="#16071c" fill-opacity="0.84" stroke="#831843" stroke-width="0.9"/>'
+            f'      <rect x="{card_x}" y="{card_y}" width="{card_w}" height="52" rx="10" '
+            f'fill="#190a28" fill-opacity="0.86" stroke="#3f1749" stroke-width="1"/>'
         )
-        parts.append(f'      <text x="{card_x + 12}" y="{card_y + 19}" font-size="8.8" fill="#f472b6" letter-spacing="0.9" opacity="0.88">{label}</text>')
+        parts.append(f'      <text x="{card_x + 12}" y="{card_y + 19}" font-size="8.8" fill="#ffb6d9" letter-spacing="0.9" opacity="0.9">{label}</text>')
         parts.append(f'      <text x="{card_x + 12}" y="{card_y + 40}" font-size="18" font-weight="700" fill="#fdf2f8">{value}</text>')
         card_x += card_w + card_gap
     parts.append("    </g>")
 
     # Bottom-right legend card
     parts.append(f"""    <g id="legend" class="mono">
-      <rect x="822" y="556" width="336" height="46" rx="9" fill="#16071c" fill-opacity="0.86" stroke="#831843" stroke-width="0.9"/>
-      <text x="840" y="583" font-size="9.5" fill="#f472b6" letter-spacing="0.9" opacity="0.88">ELEVATION</text>
-      <text x="920" y="583" font-size="9" fill="#f9a8d4" opacity="0.7">0</text>
-      <rect x="935" y="572" width="14" height="14" rx="2.5" fill="#1a0a21" stroke="#831843" stroke-width="0.7"/>
-      <rect x="955" y="570" width="14" height="16" rx="2.5" fill="#70103a" stroke="#db2777" stroke-width="0.6"/>
-      <rect x="975" y="567" width="14" height="19" rx="2.5" fill="#be185d" stroke="#f472b6" stroke-width="0.6"/>
-      <rect x="995" y="564" width="14" height="22" rx="2.5" fill="#ec4899" stroke="#f9a8d4" stroke-width="0.6"/>
-      <rect x="1015" y="560" width="14" height="26" rx="2.5" fill="#fbcfe8" stroke="#fdf2f8" stroke-width="0.6"/>
-      <text x="1038" y="583" font-size="9" fill="#fdf2f8" opacity="0.88">{stats['best_count']} peak</text>
-      <text x="1142" y="583" font-size="8.5" fill="#f472b6" text-anchor="end" opacity="0.75">({stats['best_date']})</text>
+      <rect x="822" y="556" width="336" height="46" rx="10" fill="#190a28" fill-opacity="0.88" stroke="#3f1749" stroke-width="1"/>
+      <text x="840" y="583" font-size="9.5" fill="#ffb6d9" letter-spacing="0.9" opacity="0.9">ELEVATION</text>
+      <text x="920" y="583" font-size="9" fill="#d8b4cc" opacity="0.75">0</text>
+      <rect x="935" y="572" width="14" height="14" rx="2.5" fill="#1c0a29" stroke="#5b1d5e" stroke-width="0.7"/>
+      <rect x="955" y="570" width="14" height="16" rx="2.5" fill="#6f1140" stroke="#ff2e97" stroke-width="0.6"/>
+      <rect x="975" y="567" width="14" height="19" rx="2.5" fill="#be1868" stroke="#ff5ca8" stroke-width="0.6"/>
+      <rect x="995" y="564" width="14" height="22" rx="2.5" fill="#ff4da6" stroke="#ffb6d9" stroke-width="0.6"/>
+      <rect x="1015" y="560" width="14" height="26" rx="2.5" fill="#ffcce6" stroke="#ffffff" stroke-width="0.6"/>
+      <text x="1038" y="583" font-size="9" fill="#fdf2f8" opacity="0.9">{stats['best_count']} peak</text>
+      <text x="1142" y="583" font-size="8.5" fill="#ffb6d9" text-anchor="end" opacity="0.8">({stats['best_date']})</text>
     </g>""")
 
-    # Bottom-left subtle footer stamp
-    updated_str = stats["end_date"].strftime("%Y-%m-%d")
+    # Bottom-left subtle footer stamp matching reference caption style
+    updated_str = stats["end_date"].strftime("%d %b %Y")
     parts.append(
-        f'    <text x="42" y="584" class="mono" font-size="10" fill="#f472b6" opacity="0.68">'
-        f'HEIGHT = DAILY COMMITS  ·  52-WEEK SKYLINE  ·  UPDATED {updated_str}</text>'
+        f'    <text x="42" y="584" class="mono" font-size="10.5" fill="#b388a8" opacity="0.82">'
+        f'one building per day · taller = more contributions · updated {updated_str}</text>'
     )
 
     parts.append("  </g>")

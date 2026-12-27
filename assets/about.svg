@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="About Kanishka Gupta">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170926"/>
+      <stop offset="100%" stop-color="#0c0514"/>
+    </linearGradient>
+    <radialGradient id="aboutOrb1" cx="88%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#ff2e97" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#d946ef" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0c0514" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aboutOrb2" cx="88%" cy="94%" r="36%">
+      <stop offset="0%" stop-color="#ffb6d9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0c0514" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="aboutDots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11.0" cy="11.0" r="1.0" fill="#3a1746" opacity="0.45"/></pattern>
+    <clipPath id="aboutClip">
+      <rect x="0.5" y="0.5" width="1199" height="325" rx="18"/>
+    </clipPath>
+    <style>
+    .sans { font-family: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+</style>
+  </defs>
+
+  <g clip-path="url(#aboutClip)">
+    <rect width="1200" height="326" fill="url(#aboutBg)"/>
+    <rect width="1200" height="326" fill="url(#aboutOrb1)"/>
+    <rect width="1200" height="326" fill="url(#aboutOrb2)"/>
+    <rect width="1200" height="326" fill="url(#aboutDots)"/>
+
+    <g transform="translate(56, 0)">
+      <text x="0" y="54" class="mono" font-size="16" font-weight="600" fill="#ffb6d9" letter-spacing="0.4">~/about</text>
+
+      <text x="0" y="106" class="sans" font-size="36" font-weight="800" fill="#fdf2f8" letter-spacing="-0.6">I build dependable products with clean code.</text>
+      <rect x="0" y="124" width="96" height="5" rx="2.5" fill="#ffb6d9"/>
+
+      <text x="0" y="168" class="sans" font-size="19" fill="#d8b4cc">I'm a B.Tech Computer Science student focused on growing into a strong software engineer.</text>
+      <text x="0" y="198" class="sans" font-size="19" fill="#d8b4cc">I like turning ideas into reliable products through thoughtful UI, solid backend logic,</text>
+      <text x="0" y="228" class="sans" font-size="19" fill="#d8b4cc">data structures &amp; algorithms, and active open-source collaboration.</text>
+
+      <circle cx="8" cy="272" r="6" fill="#ff5ca8"/>
+      <text x="26" y="278" class="sans" font-size="18" font-weight="700" fill="#fdf2f8">Right now: <tspan font-weight="500" fill="#f3dce9">building </tspan><tspan fill="#ffb6d9" font-weight="700">full-stack systems</tspan><tspan font-weight="500" fill="#f3dce9"> and contributing to open source.</tspan></text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="18" fill="none" stroke="#3f1749" stroke-width="1.2"/>
+</svg>
