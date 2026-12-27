@@ -32,5 +32,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kanishka-2007-tech/kanishka-2007-tech/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution grid snake animation in neon pink. Updated daily.">
+  <img src="assets/fish.svg" width="100%" alt="Fish tank: a neon-pink fish swims through the empty days of kanishka-2007-tech's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>
