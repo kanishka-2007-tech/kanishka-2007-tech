@@ -85,6 +85,10 @@ Interactive game controlled with hand gestures.<br /><br />
 
 <div align="center">
 
+<img width="100%" src="./assets/contribution-city-3d.svg" alt="3D isometric city of daily GitHub contributions for kanishka-2007-tech" />
+
+<br /><br />
+
 <img src="https://github-readme-stats.vercel.app/api?username=kanishka-2007-tech&show_icons=true&hide_border=true&bg_color=0b0f0c&title_color=86efac&icon_color=4ade80&text_color=d1fae5&rank_icon=github" height="165" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishka-2007-tech&layout=compact&hide_border=true&bg_color=0b0f0c&title_color=86efac&text_color=d1fae5&langs_count=6" height="165" alt="Top programming languages" />
 
