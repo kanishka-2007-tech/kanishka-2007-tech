@@ -401,10 +401,16 @@ def main() -> int:
         '<rect x="2" y="4.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2e97" stroke-width="2"/>'
         '<path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="#ff2e97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
     )
+    portfolio_icon = (
+        '<circle cx="12" cy="12" r="9.5" fill="none" stroke="#ffcce6" stroke-width="2"/>'
+        '<ellipse cx="12" cy="12" rx="4.2" ry="9.5" fill="none" stroke="#ffcce6" stroke-width="1.8"/>'
+        '<path d="M3 9h18M3 15h18" fill="none" stroke="#ffcce6" stroke-width="1.6"/>'
+    )
 
     files = {
         "hero.svg": build_hero(),
         "about.svg": build_about(),
+        "link-portfolio.svg": build_link_card("Portfolio", "live · vercel.app", portfolio_icon, P["soft"]),
         "link-github.svg": build_link_card("GitHub", "@kanishka-2007-tech", github_icon, P["baby"]),
         "link-linkedin.svg": build_link_card("LinkedIn", "kanishka-gupta", linkedin_icon, P["hot"]),
         "link-email.svg": build_link_card("Email", "kanishkagupta2607", email_icon, P["neon"]),

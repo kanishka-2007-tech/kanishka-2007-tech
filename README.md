@@ -7,9 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kanishka-2007-tech"><img src="assets/link-github.svg" width="32%" alt="GitHub @kanishka-2007-tech"></a>
-  <a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn kanishka-gupta"></a>
-  <a href="mailto:kanishkagupta2607@gmail.com"><img src="assets/link-email.svg" width="32%" alt="Email kanishkagupta2607@gmail.com"></a>
+  <a href="https://kanishka-gupta-portfolio.vercel.app/"><img src="assets/link-portfolio.svg" width="49%" alt="Portfolio website kanishka-gupta-portfolio.vercel.app"></a>
+  <a href="https://github.com/kanishka-2007-tech"><img src="assets/link-github.svg" width="49%" alt="GitHub @kanishka-2007-tech"></a>
+  <a href="https://www.linkedin.com/in/kanishka-gupta-7a3aa7380/"><img src="assets/link-linkedin.svg" width="49%" alt="LinkedIn kanishka-gupta"></a>
+  <a href="mailto:kanishkagupta2607@gmail.com"><img src="assets/link-email.svg" width="49%" alt="Email kanishkagupta2607@gmail.com"></a>
 </p>
 
 <p align="center">
