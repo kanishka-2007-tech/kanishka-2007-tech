@@ -286,8 +286,8 @@ def fetch_public_profile_stats(username: str, total_contribs: int) -> ProfileSta
 
 
 def fetch_contributions(username: str) -> tuple[list[DayContrib], str]:
-    days, _ = fetch_all(username)
-    return days, "public-html"
+    days, _, source = fetch_all(username)
+    return days, source
 
 
 def fetch_all(username: str) -> tuple[list[DayContrib], ProfileStats, str]:
