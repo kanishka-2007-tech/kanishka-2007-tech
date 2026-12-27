@@ -1053,16 +1053,16 @@
     <g id="top-languages">
       <text x="858" y="510" class="sans" font-size="16" font-weight="800" fill="#fdf2f8">Top languages</text>
       <text x="1146" y="510" class="mono" font-size="11.5" fill="#b388a8" text-anchor="end">by code size</text>
-      <circle cx="918" cy="582" r="46" fill="none" stroke="#ffb6d9" stroke-width="16" stroke-dasharray="99.60 289.03" stroke-dashoffset="-0.00" transform="rotate(-90 918 582)"/>
-      <circle cx="918" cy="582" r="46" fill="none" stroke="#ff4da6" stroke-width="16" stroke-dasharray="57.57 289.03" stroke-dashoffset="-101.10" transform="rotate(-90 918 582)"/>
-      <circle cx="918" cy="582" r="46" fill="none" stroke="#ff2e97" stroke-width="16" stroke-dasharray="54.07 289.03" stroke-dashoffset="-160.17" transform="rotate(-90 918 582)"/>
-      <circle cx="918" cy="582" r="46" fill="none" stroke="#d946ef" stroke-width="16" stroke-dasharray="41.65 289.03" stroke-dashoffset="-215.74" transform="rotate(-90 918 582)"/>
-      <circle cx="918" cy="582" r="46" fill="none" stroke="#fb7185" stroke-width="16" stroke-dasharray="28.07 289.03" stroke-dashoffset="-258.89" transform="rotate(-90 918 582)"/>
+      <circle cx="918" cy="582" r="46" fill="none" stroke="#ffb6d9" stroke-width="16" stroke-dasharray="99.52 289.03" stroke-dashoffset="-0.00" transform="rotate(-90 918 582)"/>
+      <circle cx="918" cy="582" r="46" fill="none" stroke="#ff4da6" stroke-width="16" stroke-dasharray="57.52 289.03" stroke-dashoffset="-101.02" transform="rotate(-90 918 582)"/>
+      <circle cx="918" cy="582" r="46" fill="none" stroke="#ff2e97" stroke-width="16" stroke-dasharray="54.26 289.03" stroke-dashoffset="-160.04" transform="rotate(-90 918 582)"/>
+      <circle cx="918" cy="582" r="46" fill="none" stroke="#d946ef" stroke-width="16" stroke-dasharray="41.61 289.03" stroke-dashoffset="-215.80" transform="rotate(-90 918 582)"/>
+      <circle cx="918" cy="582" r="46" fill="none" stroke="#fb7185" stroke-width="16" stroke-dasharray="28.04 289.03" stroke-dashoffset="-258.91" transform="rotate(-90 918 582)"/>
       <circle cx="918" cy="582" r="46" fill="none" stroke="#7e4a7d" stroke-width="16" stroke-dasharray="2.00 289.03" stroke-dashoffset="-288.45" transform="rotate(-90 918 582)"/>
       <text x="918" y="584" class="sans" font-size="22" font-weight="800" fill="#fdf2f8" text-anchor="middle">7</text><text x="918" y="601" class="mono" font-size="10.5" fill="#b388a8" text-anchor="middle">languages</text>
       <circle cx="1002" cy="522.0" r="4.5" fill="#ffb6d9"/><text x="1016" y="526.0" class="sans" font-size="13" fill="#e9d2e2">TypeScript</text><text x="1146" y="526.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">35.0%</text>
       <circle cx="1002" cy="546.0" r="4.5" fill="#ff4da6"/><text x="1016" y="550.0" class="sans" font-size="13" fill="#e9d2e2">HTML</text><text x="1146" y="550.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">20.4%</text>
-      <circle cx="1002" cy="570.0" r="4.5" fill="#ff2e97"/><text x="1016" y="574.0" class="sans" font-size="13" fill="#e9d2e2">Python</text><text x="1146" y="574.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">19.2%</text>
+      <circle cx="1002" cy="570.0" r="4.5" fill="#ff2e97"/><text x="1016" y="574.0" class="sans" font-size="13" fill="#e9d2e2">Python</text><text x="1146" y="574.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">19.3%</text>
       <circle cx="1002" cy="594.0" r="4.5" fill="#d946ef"/><text x="1016" y="598.0" class="sans" font-size="13" fill="#e9d2e2">JavaScript</text><text x="1146" y="598.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">14.9%</text>
       <circle cx="1002" cy="618.0" r="4.5" fill="#fb7185"/><text x="1016" y="622.0" class="sans" font-size="13" fill="#e9d2e2">CSS</text><text x="1146" y="622.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">10.2%</text>
       <circle cx="1002" cy="642.0" r="4.5" fill="#7e4a7d"/><text x="1016" y="646.0" class="sans" font-size="13" fill="#e9d2e2">Other</text><text x="1146" y="646.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">0.2%</text>
