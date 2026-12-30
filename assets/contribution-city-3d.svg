@@ -1008,6 +1008,7 @@
       <polygon points="736.4,595.9 747.1,601.0 736.4,606.1 725.7,601.0" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
       <polygon points="713.6,595.9 724.3,601.0 713.6,606.1 702.9,601.0" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
       <polygon points="690.8,595.9 701.5,601.0 690.8,606.1 680.1,601.0" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
+      <polygon points="770.6,601.3 781.3,606.4 770.6,611.5 759.9,606.4" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
       <polygon points="747.8,601.3 758.5,606.4 747.8,611.5 737.1,606.4" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
       <polygon points="725.0,601.3 735.7,606.4 725.0,611.5 714.3,606.4" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
       <polygon points="702.2,601.3 712.9,606.4 702.2,611.5 691.5,606.4" fill="#260f30" stroke="#13061a" stroke-width="0.35"/>
@@ -1074,7 +1075,7 @@
       <circle cx="1002" cy="618.0" r="4.5" fill="#fb7185"/><text x="1016" y="622.0" class="sans" font-size="13" fill="#e9d2e2">CSS</text><text x="1146" y="622.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">9.4%</text>
       <circle cx="1002" cy="642.0" r="4.5" fill="#7e4a7d"/><text x="1016" y="646.0" class="sans" font-size="13" fill="#e9d2e2">Other</text><text x="1146" y="646.0" class="mono" font-size="12.5" fill="#b388a8" text-anchor="end">0.2%</text>
     </g>
-    <text x="58" y="692" class="mono" font-size="11.5" fill="#b388a8">one building per day · taller = more contributions · updated 29 Dec 2026</text>
+    <text x="58" y="692" class="mono" font-size="11.5" fill="#b388a8">one building per day · taller = more contributions · updated 30 Dec 2026</text>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="718.5" rx="18" fill="none" stroke="#3f1749" stroke-width="1.2"/>
 </svg>
